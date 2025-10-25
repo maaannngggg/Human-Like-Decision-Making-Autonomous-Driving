@@ -1,0 +1,20 @@
+{
+    "num_episodes": 100,
+    "avg_reward": -23.544818598199424,
+    "std_reward": 39.76893155350674,
+    "min_reward": -302.0,
+    "max_reward": 0.0,
+    "avg_speed": 0.3063184125771099,
+    "max_speed": 2.8001893012920953,
+    "avg_distance": 11.222509332195381,
+    "max_distance": 52.401557995503936,
+    "avg_episode_length": 430.53,
+    "collision_rate": 24.0,
+    "collision_count": 24,
+    "stuck_detection_rate": 36.0,
+    "avg_stuck_steps": 5.89,
+    "avg_lateral_dist": 0.5788127816212819,
+    "avg_throttle": 0.3234042077159432,
+    "avg_steer": 0.6863153844988855,
+    "avg_brake": 0.4168557377091654
+}

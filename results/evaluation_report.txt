@@ -1,0 +1,83 @@
+================================================================================
+COMPREHENSIVE EVALUATION REPORT
+Generated: 2025-10-16 12:54:38
+================================================================================
+
+
+BASIC AGENT
+--------------------------------------------------------------------------------
+Episodes Evaluated:  20
+Average Reward:      -1239.51 ± 0.00
+Max/Min Reward:      -1239.51 / -1239.51
+Completion Rate:        100.0%
+Collision Rate:           0.0%
+Stuck Rate:               0.0%
+Average Speed:           0.00 m/s
+Average Max Speed:       0.01 m/s
+Average Distance:         1.2 m
+Average Lateral Dev:     0.06 m
+Average Progress:       100.0%
+
+NORMAL AGENT
+--------------------------------------------------------------------------------
+Episodes Evaluated:  20
+Average Reward:       -247.38 ± 0.94
+Max/Min Reward:       -243.28 / -247.60
+Completion Rate:         95.0%
+Collision Rate:           5.0%
+Stuck Rate:               0.0%
+Average Speed:           0.00 m/s
+Average Max Speed:       0.01 m/s
+Average Distance:         1.2 m
+Average Lateral Dev:     0.05 m
+Average Progress:        99.8%
+
+NATIVE AGENT
+--------------------------------------------------------------------------------
+Episodes Evaluated:  20
+Average Reward:      -1179.39 ± 334.64
+Max/Min Reward:       -385.19 / -1345.80
+Completion Rate:         80.0%
+Collision Rate:          20.0%
+Stuck Rate:               0.0%
+Average Speed:           0.00 m/s
+Average Max Speed:       0.06 m/s
+Average Distance:         1.2 m
+Average Lateral Dev:     0.05 m
+Average Progress:        87.6%
+
+================================================================================
+COMPARATIVE ANALYSIS
+================================================================================
+
+Basic → Normal Improvements:
+  Completion Rate:  -5.0%
+  Collision Rate:   +5.0%
+  Stuck Rate:       +0.0%
+  Average Speed:    +0.00 m/s
+
+Normal → Native Improvements:
+  Completion Rate:  -15.0%
+  Collision Rate:   +15.0%
+  Stuck Rate:       +0.0%
+  Average Speed:    +0.00 m/s
+
+================================================================================
+BEST PERFORMING AGENT
+================================================================================
+
+Winner: Basic Agent
+Overall Score: 88.89/100
+
+Scoring Weights:
+  - Completion Rate: 3.0x
+  - Collision Avoidance: 2.0x
+  - Stuck Avoidance: 2.0x
+  - Speed Performance: 1.0x
+  - Progress: 1.0x
+
+  Basic Agent................... 88.89/100
+  Normal Agent.................. 86.09/100
+  Native Agent.................. 76.40/100
+
+================================================================================

@@ -1,0 +1,20 @@
+{
+    "Native Agent": {
+        "avg_reward": -5.568624006041742,
+        "std_reward": 6.239007699461016,
+        "avg_speed": 0.7262378161789146,
+        "max_avg_speed": 1.719259003392826,
+        "stuck_rate": 0.0,
+        "collision_rate": 45.0,
+        "avg_distance": 23.33647143010235
+    },
+    "Normal Agent": {
+        "avg_reward": -7.997975403934122,
+        "std_reward": 5.967648635938392,
+        "avg_speed": 0.8644438164424292,
+        "max_avg_speed": 3.1639879753064655,
+        "stuck_rate": 0.0,
+        "collision_rate": 65.0,
+        "avg_distance": 20.673463657353626
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "num_episodes": 20,
+    "avg_reward": -247.38156869137055,
+    "std_reward": 0.9415223091648293,
+    "max_reward": -243.2775680926349,
+    "min_reward": -247.59757338557392,
+    "avg_length": 499.1,
+    "completion_rate": 95.0,
+    "collision_rate": 5.0,
+    "stuck_rate": 0.0,
+    "avg_speed": 3.724240293848346e-05,
+    "avg_max_speed": 0.010385245085545542,
+    "avg_distance": 1.2012537618924397,
+    "avg_lateral_deviation": 0.04816632345438634,
+    "avg_progress": 99.82
+}
